@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Walentynka z jamnikami 💖</title>
+  <title>Dzień Kobiet 🌸</title>
   <style>
     * {
       box-sizing: border-box;
@@ -17,18 +17,18 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      background: radial-gradient(circle at top, #ffd1e8, #ff69b4);
+      background: radial-gradient(circle at top, #ffd6e8, #ff69b4);
       overflow: hidden;
       touch-action: manipulation;
     }
 
     body::before {
-      content: "💖 💕 💗 💖 💕 💗";
+      content: "🌸 🌷 💐 🌸 🌷 💐";
       position: absolute;
       inset: 0;
       font-size: 3rem;
       line-height: 4rem;
-      opacity: 0.15;
+      opacity: 0.18;
       transform: rotate(-15deg);
       pointer-events: none;
     }
@@ -128,7 +128,7 @@
       position: absolute;
       font-size: 2rem;
       animation: float 6s infinite ease-in-out;
-      opacity: 0.85;
+      opacity: 0.9;
     }
 
     @keyframes float {
@@ -140,7 +140,7 @@
 </head>
 <body>
   <div class="card">
-    <h1>💖 Daga, czy zostaniesz moją walentynką? 💖</h1>
+    <h1>🌸 Daga, wszystkiego najlepszego z okazji Dnia Kobiet! 🌸<br>Przyjmiesz wirtualnego kwiatka? 💐</h1>
 
     <div class="dachshunds">
       <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Dachshund_smooth_coat.jpg" alt="jamnik" />
@@ -149,11 +149,11 @@
     </div>
 
     <div class="buttons">
-      <button id="yes">Tak 💕</button>
+      <button id="yes">Tak 🌷</button>
       <button id="no">Nie 🙈</button>
     </div>
 
-    <div class="message" id="message">YAY!!! 🐕💖 Wiedziałem!!!</div>
+    <div class="message" id="message">💐 Dla Ciebie! Wszystkiego najlepszego! 💐</div>
     <div class="big-dachshund" id="bigDachshund">🐕</div>
   </div>
 
@@ -163,10 +163,6 @@
     const container = document.querySelector('.buttons');
     const message = document.getElementById('message');
     const bigDachshund = document.getElementById('bigDachshund');
-
-    noBtn.addEventListener('touchstart', moveNo);
-    noBtn.addEventListener('click', moveNo);
-    noBtn.addEventListener('click', moveNo);
 
     function moveNo(e) {
       if (e) e.preventDefault();
@@ -178,6 +174,10 @@
       noBtn.style.top = y + 'px';
     }
 
+    noBtn.addEventListener('touchstart', moveNo);
+    noBtn.addEventListener('mouseover', moveNo);
+    noBtn.addEventListener('click', moveNo);
+
     yesBtn.addEventListener('click', () => {
       message.style.display = 'block';
       bigDachshund.classList.add('show');
@@ -185,15 +185,7 @@
       for (let i = 0; i < 12; i++) {
         const heart = document.createElement('div');
         heart.className = 'heart';
-        heart.textContent = Math.random() > 0.5 ? '💖' : '🐕';
-        heart.style.left = Math.random() * 100 + 'vw';
-        heart.style.top = Math.random() * 100 + 'vh';
-        heart.style.animationDelay = Math.random() * 3 + 's';
-        document.body.appendChild(heart);
-      }
-    });
-        heart.className = 'heart';
-        heart.textContent = Math.random() > 0.5 ? '💖' : '🐕';
+        heart.textContent = Math.random() > 0.5 ? '🌸' : '💐';
         heart.style.left = Math.random() * 100 + 'vw';
         heart.style.top = Math.random() * 100 + 'vh';
         heart.style.animationDelay = Math.random() * 3 + 's';
